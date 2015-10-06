@@ -24,7 +24,7 @@ Some examples of regular expressions and what they translate to:
 * `ab+c` = `abc`, `abbc`, `abbbc`, ...
 
 ## Grep
-[Top](#)
+[Back to Top](#)
 
 A Unix command-line utility for searching file(s) for lines that contain a regular expression pattern.
 
@@ -52,6 +52,7 @@ Stands for: **G**lobally search a **R**egular **E**xpression and **P**rint
 * Searches _file1_ for the regular expression `patterns?` and displays line numbers in the results.
 
 ## Sed
+[Back to Top](#)
 
 A Unix utility that parses and transforms text using a simple, compact programming language.  Evolved as a successor to Grep.
 
@@ -77,6 +78,7 @@ Stands for: **S**tream **Ed**itor
 * Performs the Sed operations written in the _transform.sed_ file on the _before.txt_ file and writes the output to the _after.txt_ file.
 
 ## Awk
+[Back to Top](#)
 
 An interpreted programming language for text processing, typically used for data extraction and reporting.  Standard feature of Unix-like operating systems.
 
