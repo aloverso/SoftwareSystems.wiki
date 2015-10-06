@@ -55,11 +55,11 @@ A Unix utility that parses and transforms text using a simple, compact programmi
 Stands for: **S**tream **Ed**itor
 
 ##### How to Use:
-`sed  's/phrase/replace/g'  inputFile  >  outputFile`
+`sed  's/pattern/replace/g'  inputFile  >  outputFile`
 * Most commonly used for substitutions (find and replace).
 * Can also be used for deleting, appending, inserting, etc.
 * Uses specified input and output files, otherwise defaults to Standard Input and Output.
-* `s/` at the beginning of a command means "substitute."
+* `s/` at the beginning of a command means "substitute".
 * `/g` at the end of a command means "global" and tells sed to perform an operation on every match on a line, not just the first match.
 
 ##### Some Options:
