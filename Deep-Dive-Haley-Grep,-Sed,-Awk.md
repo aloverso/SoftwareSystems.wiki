@@ -2,7 +2,7 @@ For my deep dive, I created a [presentation](http://prezi.com/uew9khbhg3sq/?utm_
 
 The information covered in the presentation is summarized below.
 
-[Regular Expressions](#regular-expressions), [Grep](#grep), [Sed](#sed), and [Awk](#awk)
+[Regular Expressions](#regular-expressions) - [Grep](#grep) - [Sed](#sed) - [Awk](#awk)
 
 ---------------------
 ## Regular Expressions
@@ -52,7 +52,7 @@ Stands for: **G**lobally search a **R**egular **E**xpression and **P**rint
 
 ## Sed
 
-A Unix utility that parses and transforms text using a simple, compact programming language.  Evolved as a successor to grep.
+A Unix utility that parses and transforms text using a simple, compact programming language.  Evolved as a successor to Grep.
 
 Stands for: **S**tream **Ed**itor
 
@@ -64,7 +64,7 @@ Stands for: **S**tream **Ed**itor
 
 ##### Some Options:
 * `s/` at the beginning of a command means "substitute".
-* `/g` at the end of a command means "global" and tells sed to perform an operation on every match on a line, not just the first match.
+* `/g` at the end of a command means "global" and tells Sed to perform an operation on every match on a line, not just the first match.
 * Multiple commands can be used together if written in a _.sed_ file and excecuted with the `-f` option.
 * In-place file editing can be done with the `-i` option.
 
@@ -73,7 +73,7 @@ Stands for: **S**tream **Ed**itor
 * Replaces all instances of the regular expression `password` with `REDACTED` in the _login-info_ file (in place).  (There are single quotes around the program so the shell won't try to interpret it.)
 
 `sed  -f  transform.sed  before.txt  >  after.txt`
-* Performs the sed operations written in the _transform.sed_ file on the _before.txt_ file and writes the output to the _after.txt_ file.
+* Performs the Sed operations written in the _transform.sed_ file on the _before.txt_ file and writes the output to the _after.txt_ file.
 
 ## Awk
 
@@ -101,4 +101,4 @@ Name derived from authors: **A**ho, **W**einberger, **K**ernighan
 
 `awk -f program-file input-file`
 
-Executes the awk commands in the _program-file_ file using the _input-file_ file as input.
+Executes the Awk commands in the _program-file_ file using the _input-file_ file as input.
