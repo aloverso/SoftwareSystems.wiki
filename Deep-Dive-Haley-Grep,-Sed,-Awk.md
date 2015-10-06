@@ -37,7 +37,7 @@ Stands for: **G**lobally search a **R**egular **E**xpression and **P**rint
 ##### Some Options:
 * `-c`: Displays the number of matched lines.
 * `-i`: Ignores case sensitivity.
-* `-n`: Displays the matches lines and their line numbers.
+* `-n`: Displays the matched lines and their line numbers.
 * `-v`: Displays all lines that DO NOT match.
 * `-w`: Matches the whole word.
 
