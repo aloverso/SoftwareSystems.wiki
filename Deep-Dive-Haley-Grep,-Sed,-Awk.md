@@ -68,9 +68,35 @@ Stands for: **S**tream **Ed**itor
 
 ##### Examples:
 `sed  -i  's/password/REDACTED/g'  login-info`
-* Replaces all instances of the regular expression `password` with `REDACTED` in the _login-info_ file (in place).
+* Replaces all instances of the regular expression `password` with `REDACTED` in the _login-info_ file (in place).  (There are single quotes around the program so the shell won't try to interpret it.)
 
 `sed  -f  transform.sed  before.txt  >  after.txt`
 * Performs the sed operations written in the _transform.sed_ file on the _before.txt_ file and writes the output to the _after.txt_ file.
 
 ## Awk
+
+An interpreted programming language for text processing, typically used for data extraction and reporting.  Standard feature of Unix-like operating systems.
+
+Name derived from authors: **A**ho, **W**einberger, **K**ernighan
+
+##### How to Use:
+`pattern { action }`
+* The **pattern** specifies when an action is performed, and is typically a regular expression.
+* If the pattern condition is true, then the **action** is taken.  Using a pattern is optional, and actions without patterns will always be performed.
+* `BEGIN` and `END` are also common patterns, meaning before and after any lines are read, respectively.
+* Uses specified input and output files, otherwise defaults to Standard Input and Output.
+
+##### Some Options:
+
+* Multiple commands can be used together if written in a _.awk_ file and excecuted with the `-f` option.
+* Awk can print, create variables, do calculations, perform checks, use _for_ loops, etc.
+* It's an entire programming language, so there's _a lot_ more it can do that isn't covered here.
+
+##### Examples:
+
+`awk '/li/ { print $0 }' mail-list`
+* Prints all lines containing the regular expression `li` in the file _mail-list_.  `$0` refers to the current line.  (There are single quotes around the program so the shell won't try to interpret it.)
+
+`awk -f program-file input-file`
+
+Executes the awk commands in the _program-file_ file using the _input-file_ file as input.
