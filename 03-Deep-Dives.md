@@ -1,1 +1,8 @@
-Deep dives info here
+## Sprint 2 (10/2)
+[Anne - Compilers](https://github.com/aloverso/SoftwareSystems/wiki/Deep-Dive-Anne-Compilers)
+
+[Haley - Grep, Sed, Awk](https://github.com/aloverso/SoftwareSystems/wiki/Deep-Dive-Haley-Grep,-Sed,-Awk)
+
+[Raagini - DSPs](https://github.com/aloverso/SoftwareSystems/wiki/Deep-Dive-Raagini-DSPs)
+
+[Sophie - Chip8 ](https://github.com/aloverso/SoftwareSystems/wiki/Deep-Dive-Sophie-Emulator)
