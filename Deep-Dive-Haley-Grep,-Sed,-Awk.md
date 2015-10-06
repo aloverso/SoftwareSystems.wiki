@@ -41,9 +41,11 @@ Stands for: **G**lobally search a **R**egular **E**xpression and **P**rint
 
 ##### Examples:
 `grep apple *.txt`
+
 * Searches all .txt files for the pattern "apple".
 
 `grep -n patterns? file1`
+
 * Searches _file1_ for the regular expression `patterns?` and displays line numbers in the results.
 
 ## Sed
