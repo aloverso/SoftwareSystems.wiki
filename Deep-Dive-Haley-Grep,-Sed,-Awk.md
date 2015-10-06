@@ -6,15 +6,15 @@ The information covered in the presentation is summarized below.
 ## Regular Expressions
 
 * A regular expression is a sequence of characters that define a search pattern.
-   * Regular characters have literal meanings.
-   * Metacharacters have special meanings.
-   * We use them together to create patterns.
+   * **Regular characters** have literal meanings.
+   * **Metacharacters** have special meanings.
+   * We use them together to create **patterns**.
 
 * Some examples of metacharacters:
 
 ![http://2.bp.blogspot.com/--t860ysZGE8/UVrWA6nO3LI/AAAAAAAAAvg/9oaDmYmD4Fo/s1600/regular-expressions-cheat-sheet.png](http://2.bp.blogspot.com/--t860ysZGE8/UVrWA6nO3LI/AAAAAAAAAvg/9oaDmYmD4Fo/s1600/regular-expressions-cheat-sheet.png)
 
-* Some examples of regular expressions and what they would match to:
+* Some examples of regular expressions and what they translate to:
    * `pattern` = `pattern`
    * `gr(a|e)y` = `gray`, `grey`
    * `colou?r` = `color`, `colour`
