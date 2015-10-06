@@ -6,8 +6,8 @@
 
 [ThinkOS Chapter 4 Questions](https://github.com/aloverso/SoftwareSystems/wiki/ThinkOS-4)
 
-ThinkOS Chapter 5 Questions
+[ThinkOS Chapter 5 Questions](https://github.com/aloverso/SoftwareSystems/wiki/ThinkOS-5)
 
-ThinkOS Chapter 6 Questions
+[ThinkOS Chapter 6 Questions](https://github.com/aloverso/SoftwareSystems/wiki/ThinkOS-6)
 
 ThinkOS Chapter 7 Questions
