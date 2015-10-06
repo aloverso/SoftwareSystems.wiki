@@ -28,19 +28,19 @@ The information covered in the presentation is summarized below.
 
 ##### How to Use:
 `grep [options] pattern [files]`
-Searches input file(s) if specified, defaults to Standard Input otherwise.
-Reports results on Standard Output.
+* Searches input file(s) if specified, defaults to Standard Input otherwise.
+* Reports results on Standard Output.
 
 ##### Options:
-`-c`: Display the number of matched lines.
-`-i`: Ignore case sensitivity.
-`-n`: Display the matches lines and their line numbers.
-`-v`: Display all lines that DO NOT match.
-`-w`: Match the whole word.
+* `-c`: Display the number of matched lines.
+* `-i`: Ignore case sensitivity.
+* `-n`: Display the matches lines and their line numbers.
+* `-v`: Display all lines that DO NOT match.
+* `-w`: Match the whole word.
 
 ##### Examples:
-`grep apple *.txt` - Searches all .txt files for the pattern "apple".
-`grep -n patterns? file1` - Searches file1 for "pattern(s)" and displays line numbers in the results.
+* `grep apple *.txt` - Searches all .txt files for the pattern "apple".
+* `grep -n patterns? file1` - Searches file1 for "pattern(s)" and displays line numbers in the results.
 
 ## Sed
 
