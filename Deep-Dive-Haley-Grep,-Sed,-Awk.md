@@ -44,7 +44,7 @@ Stands for: **G**lobally search a **R**egular **E**xpression and **P**rint
 ##### Examples:
 `grep apple *.txt`
 
-* Searches all .txt files for the pattern "apple".
+* Searches all _.txt_ files for the pattern "apple".
 
 `grep -n patterns? file1`
 
