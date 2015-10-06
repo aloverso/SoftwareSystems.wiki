@@ -101,4 +101,4 @@ Name derived from authors: **A**ho, **W**einberger, **K**ernighan
 
 `awk -f program-file input-file`
 
-Executes the Awk commands in the _program-file_ file using the _input-file_ file as input.
+* Executes the Awk commands in the _program-file_ file using the _input-file_ file as input.
