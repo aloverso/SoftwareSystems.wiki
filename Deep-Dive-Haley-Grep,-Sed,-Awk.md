@@ -23,8 +23,9 @@ The information covered in the presentation is summarized below.
 
 ## Grep
 
-* A Unix command-line utility for searching file(s) for lines that contain a regular expression pattern.
-* Stands for: **G**lobally search a **R**egular **E**xpression and **P**rint
+A Unix command-line utility for searching file(s) for lines that contain a regular expression pattern.
+
+Stands for: **G**lobally search a **R**egular **E**xpression and **P**rint
 
 ##### How to Use:
 `grep [options] pattern [files]`
@@ -39,8 +40,8 @@ The information covered in the presentation is summarized below.
 * `-w`: Match the whole word.
 
 ##### Examples:
-* `grep apple *.txt` - Searches all .txt files for the pattern "apple".
-* `grep -n patterns? file1` - Searches file1 for "pattern(s)" and displays line numbers in the results.
+* `grep apple *.txt`  --  Searches all .txt files for the pattern "apple".
+* `grep -n patterns? file1`  --  Searches file1 for "pattern(s)" and displays line numbers in the results.
 
 ## Sed
 
