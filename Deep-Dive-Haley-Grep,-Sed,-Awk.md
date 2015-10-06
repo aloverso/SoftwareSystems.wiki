@@ -6,6 +6,7 @@ The information covered in the presentation is summarized below.
 
 ---------------------
 ## Regular Expressions
+[Back to Top](#)
 
 A **regular expression** is a sequence of characters that define a search pattern.
 * **Regular characters** have literal meanings.
