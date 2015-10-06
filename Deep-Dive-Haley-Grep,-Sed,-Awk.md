@@ -5,7 +5,7 @@ The information covered in the presentation is summarized below.
 ---------------------
 ## Regular Expressions
 
-* A regular expressions is a sequence of characters that define a search pattern.
+* A regular expression is a sequence of characters that define a search pattern.
    * Regular characters have literal meanings.
    * Metacharacters have special meanings.
    * We use them together to create patterns.
