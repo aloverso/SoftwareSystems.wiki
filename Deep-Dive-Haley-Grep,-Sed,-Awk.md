@@ -5,7 +5,7 @@ The information covered in the presentation is summarized below.
 [Regular Expressions](#regular-expressions) | [Grep](#grep) | [Sed](#sed) | [Awk](#awk)
 
 ---------------------
-## Regular Expressions
+## [Regular Expressions](#)
 [Back to Top](#)
 
 A **regular expression** is a sequence of characters that define a search pattern.
