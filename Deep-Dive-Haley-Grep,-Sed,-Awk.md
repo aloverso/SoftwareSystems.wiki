@@ -24,6 +24,7 @@ Some examples of regular expressions and what they translate to:
 * `ab+c` = `abc`, `abbc`, `abbbc`, ...
 
 ## Grep
+[Top](#)
 
 A Unix command-line utility for searching file(s) for lines that contain a regular expression pattern.
 
