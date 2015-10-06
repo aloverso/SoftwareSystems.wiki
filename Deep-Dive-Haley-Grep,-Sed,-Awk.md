@@ -33,11 +33,11 @@ Stands for: **G**lobally search a **R**egular **E**xpression and **P**rint
 * Reports results on Standard Output.
 
 ##### Some Options:
-* `-c`: Display the number of matched lines.
-* `-i`: Ignore case sensitivity.
-* `-n`: Display the matches lines and their line numbers.
-* `-v`: Display all lines that DO NOT match.
-* `-w`: Match the whole word.
+* `-c`: Displays the number of matched lines.
+* `-i`: Ignores case sensitivity.
+* `-n`: Displays the matches lines and their line numbers.
+* `-v`: Displays all lines that DO NOT match.
+* `-w`: Matches the whole word.
 
 ##### Examples:
 `grep apple *.txt`
