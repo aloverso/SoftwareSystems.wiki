@@ -2,6 +2,8 @@ For my deep dive, I created a [presentation](http://prezi.com/uew9khbhg3sq/?utm_
 
 The information covered in the presentation is summarized below.
 
+[Grep](##Grep)
+
 ---------------------
 ## Regular Expressions
 
