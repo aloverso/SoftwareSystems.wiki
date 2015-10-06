@@ -59,10 +59,10 @@ Stands for: **S**tream **Ed**itor
 * Most commonly used for substitutions (find and replace).
 * Can also be used for deleting, appending, inserting, etc.
 * Uses specified input and output files, otherwise defaults to Standard Input and Output.
-* `s/` at the beginning of a command means "substitute".
-* `/g` at the end of a command means "global" and tells sed to perform an operation on every match on a line, not just the first match.
 
 ##### Some Options:
+* `s/` at the beginning of a command means "substitute".
+* `/g` at the end of a command means "global" and tells sed to perform an operation on every match on a line, not just the first match.
 * Multiple commands can be used together if written in a _.sed_ file and excecuted with the `-f` option.
 * In-place file editing can be done with the `-i` option.
 
