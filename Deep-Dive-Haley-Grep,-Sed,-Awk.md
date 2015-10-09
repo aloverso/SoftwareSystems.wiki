@@ -73,9 +73,11 @@ Stands for: **S**tream **Ed**itor
 
 ##### Examples:
 `sed  -i  's/password/REDACTED/g'  login-info`
+
 Replaces all instances of the regular expression `password` with `REDACTED` in the _login-info_ file (in place).  (There are single quotes around the program so the shell won't try to interpret it.)
 
 `sed  -f  transform.sed  before.txt  >  after.txt`
+
 Performs the Sed operations written in the _transform.sed_ file on the _before.txt_ file and writes the output to the _after.txt_ file.
 
 ## Awk
@@ -101,6 +103,7 @@ Name derived from authors: **A**ho, **W**einberger, **K**ernighan
 ##### Examples:
 
 `awk '/li/ { print $0 }' mail-list`
+
 Prints all lines containing the regular expression `li` in the file _mail-list_.  `$0` refers to the current line.  (There are single quotes around the program so the shell won't try to interpret it.)
 
 `awk -f program-file input-file`
