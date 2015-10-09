@@ -46,11 +46,11 @@ Stands for: **G**lobally search a **R**egular **E**xpression and **P**rint
 ##### Examples:
 `grep apple *.txt`
 
-* Searches all _.txt_ files for the pattern `apple`.
+Searches all _.txt_ files for the pattern `apple`.
 
 `grep -n patterns? file1`
 
-* Searches _file1_ for the regular expression `patterns?` and displays line numbers in the results.
+Searches _file1_ for the regular expression `patterns?` and displays line numbers in the results.
 
 ## Sed
 [Back to Top](#)
@@ -73,10 +73,10 @@ Stands for: **S**tream **Ed**itor
 
 ##### Examples:
 `sed  -i  's/password/REDACTED/g'  login-info`
-* Replaces all instances of the regular expression `password` with `REDACTED` in the _login-info_ file (in place).  (There are single quotes around the program so the shell won't try to interpret it.)
+Replaces all instances of the regular expression `password` with `REDACTED` in the _login-info_ file (in place).  (There are single quotes around the program so the shell won't try to interpret it.)
 
 `sed  -f  transform.sed  before.txt  >  after.txt`
-* Performs the Sed operations written in the _transform.sed_ file on the _before.txt_ file and writes the output to the _after.txt_ file.
+Performs the Sed operations written in the _transform.sed_ file on the _before.txt_ file and writes the output to the _after.txt_ file.
 
 ## Awk
 [Back to Top](#)
@@ -101,8 +101,8 @@ Name derived from authors: **A**ho, **W**einberger, **K**ernighan
 ##### Examples:
 
 `awk '/li/ { print $0 }' mail-list`
-* Prints all lines containing the regular expression `li` in the file _mail-list_.  `$0` refers to the current line.  (There are single quotes around the program so the shell won't try to interpret it.)
+Prints all lines containing the regular expression `li` in the file _mail-list_.  `$0` refers to the current line.  (There are single quotes around the program so the shell won't try to interpret it.)
 
 `awk -f program-file input-file`
 
-* Executes the Awk commands in the _program-file_ file using the _input-file_ file as input.
+Executes the Awk commands in the _program-file_ file using the _input-file_ file as input.
