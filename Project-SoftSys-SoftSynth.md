@@ -1,6 +1,6 @@
-## All These Things That We’ve Done
+# All These Things That We’ve Done
 
-### We Built This Circuit
+## We Built This Circuit
 
 We followed the Instructables instructions for building our synthesizer.  Conveniently, it was already organized into steps that allowed for easy incremental testing, because at each step we could send a ramp wave or sine wave through our circuit and view the output, comparing the changes to the original input signal to see whether it was changed as we expected.
 
@@ -33,7 +33,7 @@ Pretty flashing dancey lights to make everything more fun.
 #### Incremental testing
 Each time we added a new component, we tested the circuit to make sure that the component worked correctly.  This made debugging much easier, because we could catch problems as they arose.
 
-### Domo Arigato Mr. Arduino
+## Domo Arigato Mr. Arduino
 
 #### Interrupts
 Arduino interrupts allow you to pause what you are doing in your main loop() function and jump to a special function called an "interrupt routine."  Once this routine is done you come back to where you left off in the loop().  
@@ -49,7 +49,7 @@ To create songs, we programmed the Arduino to output different note frequencies 
 #### LEDs
 We programmed the LEDs to dance beautifully with our music.
 
-### Time Keeps on Slippin (slippin, slippin) into the Future Work
+## Time Keeps on Slippin (slippin, slippin) into the Future Work
 
 One of our original plans for a project was to create a keyboard that could input notes, which you would hear processed in the synthesizer and outputted from our circuit.  We planned to do this using a MakeyMakey, which allows you to receive signals from objects like bananas.  As we attempted this however, we found that our particular MakeyMakey model could not be reprogrammed, so we did not have enough output pins to make this possible.
 
