@@ -11,3 +11,9 @@ Welcome to the SoftwareSystems wiki!
 [Head First C Exercises](https://github.com/aloverso/SoftwareSystems/wiki/02-HFC-Exercises)
 
 [Deep Dives](https://github.com/aloverso/SoftwareSystems/wiki/03-Deep-Dives)
+
+**Projects:**
+
+[Project 01 - SoftSys SoftSynth](https://github.com/aloverso/SoftwareSystems/wiki/Project-SoftSys-SoftSynth)
+
+[Project 02 - TBD]
