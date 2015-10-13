@@ -6,23 +6,23 @@ The following are the components of our circuit:
 
 **DAC R2R**
 
-“Digital to analog converter.”  Converts Arduino digital output to analog waveform (since the Arduino doesn’t have analog output capabilities.
+DAC stands for "digital to analog converter."  This component converts the Arduino digital output to an analog waveform (since the Arduino doesn’t have analog output capabilities).
 
 **DAC Buffer**
 
-Buffer to protect the DAC since it is sensitive to loads.  Driving the speaker directly from the DAC would distort the signal.
+A buffer to protect the DAC, which is sensitive to loads.  Driving the speaker directly from the DAC would distort the signal.
 
 **Lowpass Filter**
 
-Smooths out the DAC signal so that there’s less noise and we get a smoother sound
+A filter to smooth out the DAC signal so that there’s less noise and we get a smoother sound.
 
 **Signal Amplitude**
 
-Potentiometer to control the amplitude of the signal (volume control).
+A potentiometer to control the amplitude of the signal, which acts as the volume control.
 
 **Amplifier**
 
-Increases the current so we can drive the speaker.
+This component increases the current so we can drive the speaker.
 
 **DC Offset**
 
