@@ -54,7 +54,7 @@ We looked up the [characteristic frequencies of musical notes](http://www.phy.mt
 
 **Creating Songs**
 
-To create songs, we programmed the Arduino to output different note frequencies for different lengths of time.  We looked up some songs to find the notes and durations, translating from piano sheet music or other sources.  We then compiled them into our program to play such songs as Hedwig’s Theme or the Mario Theme Song.
+To create songs, we programmed the Arduino to output different note frequencies for different lengths of time.  We looked up some songs to find the notes and durations, translating from piano sheet music or other sources.  We then compiled them into our program to play such songs as [Hedwig’s Theme](https://www.youtube.com/watch?v=zCNHVMIYqiA) or the [Mario Theme Song](https://www.youtube.com/watch?v=mnipB_8Br8U).
 
 **LEDs**
 
