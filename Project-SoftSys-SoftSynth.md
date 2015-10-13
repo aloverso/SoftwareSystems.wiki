@@ -50,7 +50,7 @@ We set up two interrupts, one to run very fast, and one to act as a metronome, t
 
 **Note Frequencies**
 
-We looked up the characteristic frequencies of musical notes (http://www.phy.mtu.edu/~suits/notefreqs.html) and stored these values as variables in our code so that we could easily refer to them later when building songs.
+We looked up the [characteristic frequencies of musical notes](http://www.phy.mtu.edu/~suits/notefreqs.html) and stored these values as variables in our code so that we could easily refer to them later when building songs.
 
 **Creating Songs**
 
