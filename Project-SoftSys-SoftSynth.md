@@ -26,7 +26,7 @@ This component increases the current so we can drive the speaker.
 
 **DC Offset**
 
-OUR NEMESIS. This section of the circuit is responsible for shifting our signal, which is currently centered around 2.5 V, to being centered around 0V so that it oscillates the way that most audio signals do, and sounds right.
+This section of the circuit is responsible for shifting our signal, which is currently centered around 2.5 V, to being centered around 0V so that it oscillates the way that most audio signals do, and sounds right.
 
 **Output**
 
