@@ -1,5 +1,3 @@
-# All These Things That We’ve Done
-
 ## We Built This Circuit
 
 We followed the Instructables instructions for building our synthesizer.  Conveniently, it was already organized into steps that allowed for easy incremental testing, because at each step we could send a ramp wave or sine wave through our circuit and view the output, comparing the changes to the original input signal to see whether it was changed as we expected.
