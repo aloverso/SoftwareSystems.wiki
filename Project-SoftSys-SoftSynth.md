@@ -34,11 +34,8 @@ A speaker to play our beautiful, beautiful tones/tunes.
 
 **LEDs**
 
-Pretty flashing dancey lights to make everything more fun.
+Light up in time with the music for added effect!
 
-**Incremental Testing**
-
-Each time we added a new component, we tested the circuit to make sure that the component worked correctly.  This made debugging much easier, because we could catch problems as they arose.
 
 ## Domo Arigato Mr. Arduino
 
@@ -50,15 +47,16 @@ We set up two interrupts, one to run very fast, and one to act as a metronome, t
 
 **Note Frequencies**
 
-We looked up the [characteristic frequencies of musical notes](http://www.phy.mtu.edu/~suits/notefreqs.html) and stored these values as variables in our code so that we could easily refer to them later when building songs.
+We looked up the [characteristic frequencies of musical notes](http://www.phy.mtu.edu/~suits/notefreqs.html) and stored these values as constants in our code so that we could easily refer to them later when building songs.
 
 **Creating Songs**
 
-To create songs, we programmed the Arduino to output different note frequencies for different lengths of time.  We looked up some songs to find the notes and durations, translating from piano sheet music or other sources.  We then compiled them into our program to play such songs as [Hedwig’s Theme](https://www.youtube.com/watch?v=zCNHVMIYqiA) or the [Mario Theme Song](https://www.youtube.com/watch?v=mnipB_8Br8U).
+To create songs, we programmed the Arduino to output different note frequencies for different lengths of time.  We looked up some songs to find the notes and durations, translating from piano sheet music or other sources.  We then compiled them into our program to play such songs as [Hedwig’s Theme](https://www.youtube.com/watch?v=zCNHVMIYqiA) and the [Mario Theme Song](https://www.youtube.com/watch?v=mnipB_8Br8U).
 
 **LEDs**
 
-We programmed the LEDs to dance beautifully with our music.
+We set up an LED on each remaining Arduino output pin, which allowed us to have 12.  We then assigned each LED specific notes to light up along with, adding an extra dimension to our final product.
+
 
 ## Time Keeps on Slippin (slippin, slippin) into the Future Work
 
