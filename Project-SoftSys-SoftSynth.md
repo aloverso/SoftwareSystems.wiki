@@ -30,11 +30,11 @@ This section of the circuit is responsible for shifting our signal, which is cur
 
 **Output**
 
-A speaker to play our beautiful, beautiful tones/tunes.
+A speaker to play our beautiful tones/tunes.
 
 **LEDs**
 
-Light up in time with the music for added effect!
+Light up in time with the music for added effect.
 
 
 ## Domo Arigato Mr. Arduino
