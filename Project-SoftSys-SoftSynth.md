@@ -4,7 +4,7 @@ We followed the Instructables instructions for building our synthesizer.  Conven
 
 The following are the components of our circuit:
 
-**DAC R2R**
+**DAC**
 
 DAC stands for "digital to analog converter."  This component converts the Arduino digital output to an analog waveform (since the Arduino doesn’t have analog output capabilities).
 
