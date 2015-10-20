@@ -105,3 +105,37 @@ To solve this:
 hip8->opcode = chip8->gameMemory[chip8->programCounter] << 8 | chip8->gameMemory[chip8->programCounter + 1];
 ```
 In English, the above code shifts the byte at the current program counter over 8, then does an `or` operation with the next byte to get an 16bit/2byte opcode.
+
+After successfully retrieving the opcode, we consult the [opcode table](https://en.wikipedia.org/wiki/CHIP-8#Opcode_table) to decide what to do next. In our code, it's basically a giant switch statement that juggles around memory as necessary.
+
+We `and` each bit of the opcode with a mask to look at each bit separately. A fragment of this switch table looks like:
+```c
+        chip8->opcode = chip8->gameMemory[chip8->programCounter] << 8 | chip8->gameMemory[chip8->programCounter + 1];
+        switch(chip8->opcode & 0xF000){
+            case 0x0000:
+                switch(chip8->opcode & 0x000F){
+                    case 0x0000: // 00E0: Clears the screen
+                        memset(chip8->graphics, 0, sizeof(chip8->graphics));
+                        chip8->programCounter += 2;
+                    break;
+
+                    case 0x000E: // 00EE: Returns from subroutine
+                        chip8->programCounter = chip8->stack[(--chip8->stackPointer)&0xF] + 2;
+                    break;
+                    default: printf("Wrong opcode: %X\n", chip8->opcode); getchar();
+
+                }
+            break;
+```
+
+***
+
+###That's it!
+An emulator basically needs:
+* Input/output
+* CPU
+* Datamemory
+
+We have basically initialized the CPU, then had a fetch/decode loop running infinitely while the game runs and moves memory around to make interesting happen on a screen. Use your new emulator to play all sorts of cool games like tetris and space invaders!
+
+![demo](http://i.imgur.com/Miwdr1C.png)
