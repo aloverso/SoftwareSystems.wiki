@@ -5,4 +5,4 @@
 
 [Raagini - DSPs](https://github.com/aloverso/SoftwareSystems/wiki/Deep-Dive-Raagini-DSPs)
 
-[Sophie - Chip8 ](https://github.com/aloverso/SoftwareSystems/wiki/Deep-Dive-Sophie-Emulator)
+[Sophie - Chip8 ](https://github.com/aloverso/SoftwareSystems/wiki/Deep-Dive-Sophie-chip8-Emulator)
