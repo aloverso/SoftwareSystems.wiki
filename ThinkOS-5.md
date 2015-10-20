@@ -1,4 +1,4 @@
-## ThinkOS Chapter 5
+# ThinkOS Chapter 5
 
 **1. Suppose you have the value 128 stored as an unsigned 8-bit number.  What happens if you convert it to a 16-bit number and accidentally apply sign extension?**
 
