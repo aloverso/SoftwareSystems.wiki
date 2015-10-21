@@ -10,7 +10,7 @@ The following are the components of our circuit:
 
 **DAC**
 
-DAC stands for "digital to analog converter."  This component converts the Arduino digital output to an analog waveform (since the Arduino doesn’t have analog output capabilities). It takes in 8 inputs from 8 digital pins, each of which output a sin wave. The output is an 8-bit analog sin wave.
+DAC stands for "digital to analog converter."  This component converts the Arduino digital output to an analog waveform (since the Arduino doesn’t have analog output capabilities). It takes in 8 inputs from 8 digital pins, each of which output a sin wave. The output is an 8-bit analog sin wave. In the instructables instructions, the author uses an array of resistors. We used an R2R (resistor array) which made it easier to see the inputs and outputs of the DAC.
 
 **DAC Buffer**
 
