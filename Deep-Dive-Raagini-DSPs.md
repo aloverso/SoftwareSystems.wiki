@@ -6,7 +6,7 @@ The goal of this deep dive is to delve into what digital signal processing is, s
 
 Digital signal processing is the method by which we collect data from around us in the form of analog signals, convert them to ditigal signals, do work on those digital signals, and output them as analog signals again. This allows us to perform really quick calculations on data and easily transfer them to other systems.
 
-Signal processing can best be explained through example, so this ipython notebook goes through the basics of what a signal is, how we convert it to a wave of specific length and frequency, and how to convert that wave from the time domain into the frequency domain to filter it.
+Signal processing can best be explained through example, so [this ipython notebook] (http://nbviewer.ipython.org/github/aloverso/SoftwareSystems/blob/master/deep_dives/raagini_dsp_dive/SoftsysDSPDive.ipynb) goes through the basics of what a signal is, how we convert it to a wave of specific length and frequency, and how to convert that wave from the time domain into the frequency domain to filter it.
 
 The conversion from the time to frequency domain is done using a Fourier Transform, which is based on the fact that any signal is made of a sum of sine and cosine waves of different frequencies. Once we know these frqeuencies, it's easy to alter them by cutting out high frequencies (Low Pass Filter), cutting out low frequencies (High Pass Filter) or leaving only a certain range of frequencies (Bandstop Filter).
 
