@@ -1,4 +1,4 @@
-### Sprint 2 (10/2)
+## Sprint 2 (10/2)
 [Anne - Compilers](https://github.com/aloverso/SoftwareSystems/wiki/Deep-Dive-Anne-Compilers)
 
 [Haley - Grep, Sed, Awk](https://github.com/aloverso/SoftwareSystems/wiki/Deep-Dive-Haley-Grep,-Sed,-Awk)
@@ -7,7 +7,7 @@
 
 [Sophie - Chip8 ](https://github.com/aloverso/SoftwareSystems/wiki/Deep-Dive-Sophie-chip8-Emulator)
 
-### Sprint 5 (11/3)
+## Sprint 5 (11/3)
 [Anne - Pointers]()
 
 [Haley - Garbage Collection]()
