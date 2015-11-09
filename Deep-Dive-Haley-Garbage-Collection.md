@@ -1,5 +1,7 @@
 For my deep dive, I created a [**presentation**](http://prezi.com/ghbdqruvdwom/?utm_campaign=share&utm_medium=copy&rc=ex0share) to teach the basics of garbage collection. I also found a [**walk-through**](http://journal.stuffwithstuff.com/2013/12/08/babys-first-garbage-collector/) of how to implement a basic mark-sweep garbage collector in C, which we completed as an exercise.
 
+**[Summary](#what-is-garbage-collection?) | [Methods](#some-garbage-collection-methods) | [Guess the Method](#guess-the-gc-method) | [Why Not in C?](#why-doesn't-c-have-garbage-collection?)**
+
 ---------------------------------------------------------------------------------------------------------
 ###What is Garbage Collection?
 Automatic memory management.  Reclaims memory from objects no longer being used by a program.
