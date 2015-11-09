@@ -10,7 +10,7 @@
 ## Sprint 5 (11/3)
 [Anne - Pointers]()
 
-[Haley - Garbage Collection]()
+[Haley - Garbage Collection](https://github.com/aloverso/SoftwareSystems/wiki/Deep-Dive-Haley-Garbage-Collection)
 
 [Raagini - ARM Assembly]()
 
