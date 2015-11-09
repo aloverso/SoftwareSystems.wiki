@@ -4,6 +4,8 @@ For my deep dive, I created a [**presentation**](http://prezi.com/ghbdqruvdwom/?
 
 ---------------------------------------------------------------------------------------------------------
 ###What is Garbage Collection?
+[Back to Top](#)
+
 Automatic memory management.  Reclaims memory from objects no longer being used by a program.
 
 **Pros**: Automatic!  Less work and fewer mistakes to worry about for the programmer (such as dangling pointers, double free bugs, and memory leaks).
@@ -12,6 +14,8 @@ Automatic memory management.  Reclaims memory from objects no longer being used 
 
 ---------------------------------------------------------------------------------------------------------
 ###Some Garbage Collection Methods
+[Back to Top](#)
+
 ####Mark Sweep
 Sweeps program, marks all reachable objects, frees objects that haven't been marked.
 
@@ -35,6 +39,8 @@ Each object has a counter of references and is freed once the count reaches zero
 
 ---------------------------------------------------------------------------------------------------------
 ###Guess the GC Method
+[Back to Top](#)
+
 ![Copying collection](http://www.memorymanagement.org/_images/copying.svg)
 
 ![Mark sweep](https://plumbr.eu/wp-content/uploads/2015/05/Java-GC-mark-and-sweep.png)
@@ -43,6 +49,8 @@ Each object has a counter of references and is freed once the count reaches zero
 
 ---------------------------------------------------------------------------------------------------------
 ###Why Doesn't C Have Garbage Collection?
+[Back to Top](#)
+
 Performance vs. convenience trade-off.  Without garbage collection, programs have less overhead and run more efficiently and reliably.
 
 However, if you really want a garbage collector for C, some do exist.  The most well known is [**Boehm GC**](http://www.hboehm.info/gc/), which utilizes mark sweep.
