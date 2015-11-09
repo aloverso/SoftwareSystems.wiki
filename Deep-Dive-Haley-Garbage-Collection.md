@@ -32,13 +32,16 @@ Each object has a counter of references and is freed once the count reaches zero
 **Pros**: Guarantees objects are destroyed as soon as unreachable. Program doesn't need to stop.
 
 ---------------------------------------------------------------------------------------------------------
-###Guess the GC Method!
+###Guess the GC Method
 
 ![Copy collection](http://www.memorymanagement.org/_images/copying.svg)
+Copying collection.
 
 ![Mark sweep](https://plumbr.eu/wp-content/uploads/2015/05/Java-GC-mark-and-sweep.png)
+Mark sweep.
 
 ![Reference counting](https://plumbr.eu/wp-content/uploads/2015/05/Java-GC-counting-references1.png)
+Reference counting.
 
 ---------------------------------------------------------------------------------------------------------
 ###Why Doesn't C Have Garbage Collection?
