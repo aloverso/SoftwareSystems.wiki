@@ -34,7 +34,7 @@ Each object has a counter of references and is freed once the count reaches zero
 ---------------------------------------------------------------------------------------------------------
 ###Guess the GC Method!
 
-![Copy collection](https://lh5.googleusercontent.com/RMqUxZGAwk72FLS98x7xcXZizMyrQk12HYcXeJfxWYapc6jR99D_82cGiAT7Silx8sDqEL2ORNcWeoUFvAMVlmsNkzZFDRCb7pl_k1IzM9yfwhrsPiuZxx26LotAlQF71Q)
+![Copy collection](http://www.memorymanagement.org/_images/copying.svg)
 
 ![Mark sweep](https://plumbr.eu/wp-content/uploads/2015/05/Java-GC-mark-and-sweep.png)
 
