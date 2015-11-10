@@ -2,7 +2,7 @@ For my deep dive, I created a [presentation](http://prezi.com/ghbdqruvdwom/?utm_
 
 The presentation is summarized below.
 
-**[Summary](#what-is-garbage-collection) | [Methods](#some-garbage-collection-methods) | [Guess the Method](#guess-the-gc-method) | [Why Not in C?](#why-doesnt-c-have-garbage-collection)**
+**[Overview](#what-is-garbage-collection) | [Methods](#some-garbage-collection-methods) | [Guess the Method](#guess-the-gc-method) | [Why Not in C?](#why-doesnt-c-have-garbage-collection)**
 
 ---------------------------------------------------------------------------------------------------------
 ###What is Garbage Collection?
