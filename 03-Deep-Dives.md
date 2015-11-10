@@ -8,7 +8,7 @@
 [Sophie - Chip8 ](https://github.com/aloverso/SoftwareSystems/wiki/Deep-Dive-Sophie-chip8-Emulator)
 
 ## Sprint 5 (11/3)
-[Anne - Pointers]()
+[Anne - Pointers](https://github.com/aloverso/SoftwareSystems/wiki/Deep-Dive-Anne-Pointers)
 
 [Haley - Garbage Collection](https://github.com/aloverso/SoftwareSystems/wiki/Deep-Dive-Haley-Garbage-Collection)
 
