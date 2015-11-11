@@ -132,3 +132,7 @@ int* i; // i is a pointer. this is valid, but not recommended because:
 int* i, j, k; // only i is a pointer, but this is not clear by the declaration
 int *i, *j, *k; // all are pointers
 ```
+
+## Practice Exercise
+
+The `sleep.c` file ([link here](https://github.com/aloverso/SoftwareSystems/tree/master/deep_dives/anne_pointerz)) contains a wild amount of outright wrong pointer usage.  Try to fix the function, and try to do as much as you can without looking at the compiler errors for guidance.  The `sleep_sol.c` file contains the solution.
