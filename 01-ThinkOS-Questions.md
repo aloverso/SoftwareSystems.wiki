@@ -10,4 +10,6 @@
 
 [ThinkOS Chapter 6 Questions](https://github.com/aloverso/SoftwareSystems/wiki/ThinkOS-6)
 
-ThinkOS Chapter 7 Questions
+[ThinkOS Chapter 7 Questions](https://github.com/aloverso/SoftwareSystems/wiki/ThinkOS-7)
+
+[ThinkOS Chapter 8 Questions](https://github.com/aloverso/SoftwareSystems/wiki/ThinkOS-8)
