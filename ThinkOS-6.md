@@ -1,6 +1,6 @@
 # ThinkOS Chapter 6
 
-**1. Which memory management functions would you expect to take constant time?  Which ones take time proportional to the size of the allocated chunk?
+#####1. Which memory management functions would you expect to take constant time?  Which ones take time proportional to the size of the allocated chunk?
 
 `malloc` and `free` are constant, but `calloc` and `realloc` scale with the size of the allocated chunk. The first two simply allocate then return a pointer address, but `calloc` and `realloc` do work on the chunk of memory.
 
