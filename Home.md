@@ -16,4 +16,4 @@ Welcome to the SoftwareSystems wiki!
 
 [Project 01 - SoftSys SoftSynth](https://github.com/aloverso/SoftwareSystems/wiki/Project-SoftSys-SoftSynth)
 
-[Project 02 - OS for Raspberry Pi]
+[Project 02 - OS for Raspberry Pi](https://github.com/aloverso/SoftwareSystems/wiki/Project-Raspi-OS)
