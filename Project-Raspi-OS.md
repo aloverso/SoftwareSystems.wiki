@@ -33,3 +33,4 @@ From there, we struggled for a long time about why the OS wouldn't boot onto the
 
 ### 1. Loading the Kernel and LED
 
+## Sprint 6 - Crying and Failing
