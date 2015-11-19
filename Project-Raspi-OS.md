@@ -38,4 +38,4 @@ From there, we struggled for a long time about why the OS wouldn't boot onto the
 
 1. Put Minix on the Pi
 
-2. 
+2. Read GPIO output via Serial with fancy cable
