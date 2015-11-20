@@ -31,11 +31,43 @@ From there, we struggled for a long time about why the OS wouldn't boot onto the
 
 4. Get our file structure working, get it consistent, improve our Makefile
 
-### 1. Loading the Kernel and LED
-
-## Sprint 6 - Crying and Failing
 **Tasks Failed:**
 
 1. Put Minix on the Pi
 
 2. Read GPIO output via Serial with fancy cable
+
+### 1. Loading the Kernel and LED
+
+After we figured out why we couldn't see anything when we tried booting on baremetal, we wanted to prove that we were, in fact, actually successfully loading our kernel.  To do this, we learned how to toggle the onboard green LED built into the Pi, so that our kernel flashed the LED to signal that the OS was properly loading and working.
+
+After some research, we found an example that showed how to define the GPIO pins, and how to send signals to flash it on and off.  This was successful after figuring out which GPIO definitions to use for our Pi 2.  The final definitions are included in the [`gpio.h`](https://github.com/aloverso/SoftwareSystems/blob/master/os/include/gpio.h) file.
+
+From there, we decided it would useful to wrap the LED functions in a nice library that could eventually be called from command line in our OS.  This is when we created `led.h` and [`led.c`](https://github.com/aloverso/SoftwareSystems/blob/master/os/include/led.c), which initializes the LED to be written to, and then contains a blink function that will blink the LED once at a given frequency.  This is intended to be called within a while loop so that it blinks repeatedly.
+
+The blink function looks like this:
+```
+// frequency is number of blinks per second
+void led_blink(volatile unsigned int *gpio, float freq)
+{
+    int32_t counts = 1000000 / freq;
+    freq++;
+    delay(counts);
+    // turn led OFF
+    gpio[LED_GPCLR] = (1 << LED_GPIO_BIT);
+
+    delay(counts);
+
+    // turn led ON
+    gpio[LED_GPSET] = (1 << LED_GPIO_BIT);
+}
+```
+
+One interesting thing to note here is that it takes the frequency and divides by a million to figure out the delay.  This is because we determined through trial and error that calling our delay function for one million counts is approximately half a second, so a frequency of one will blink once per second (approximately) - on for half the time, off for half the time.
+
+We actually had some difficulty getting the `int_32 counts = 1000000 / freq;` line working.  This is because, as we found, using things like division requires the `libgcc.a` archive.  We had a lot of difficulty figuring out why our linker wasn't able to find that file, but eventually remembered that it was because we needed to link not to the usual location of `libgcc.a`, but the location of the the file for our specific cross-compiler.  We were able to link this in our linking portion of our Makefile like this:
+```
+myos.elf: *.o
+	$(CC) -T linker.ld -o $@ -ffreestanding -O2 -nostdlib *.o -L~/opt/cross/lib/gcc/arm-none-eabi/4.8.4 -lgcc
+```
+The `-L` option gives the directory of our cross-compiler's libgcc location, and then we use the `-lgcc` command to specify which library we're looking for.  This also needs to be at the end of the line, we learned - it can't be stuck in the middle of the command.
