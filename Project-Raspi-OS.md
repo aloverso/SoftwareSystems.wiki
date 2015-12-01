@@ -37,7 +37,7 @@ From there, we struggled for a long time about why the OS wouldn't boot onto the
 
 2. Read GPIO output via Serial with fancy cable
 
-### 1. Loading the Kernel and LED
+### Loading the Kernel and LED
 
 After we figured out why we couldn't see anything when we tried booting on baremetal, we wanted to prove that we were, in fact, actually successfully loading our kernel.  To do this, we learned how to toggle the onboard green LED built into the Pi, so that our kernel flashed the LED to signal that the OS was properly loading and working.
 
@@ -74,6 +74,11 @@ The `-L` option gives the directory of our cross-compiler's libgcc location, and
 
 ### Shell Improvements
 
+After we had our kernel printing "Hello, world!" to the screen, we wanted it to behave more like the typical command-line-interface you might find in a Linux system.  This required a couple steps.  What we needed was a way to store not each character individually as it is entered, but the entire command until the user presses enter.  We did this by creating an 80-character array, and each character that gets entered into UART gets stored into the array.  Then, when we detect a carriage return ('\r' in C), we reset the array back to no characters, and parse whatever was in there.  Our goal is to create a calculator program that will open a process if "calc" is typed as a command, so if enter is pressed, we test if the command is "calc" and if so, start a new program.
+
+We also added a line of code to print a `>` character at the beginning of every line after enter is pressed, distinguishing between output and user input, and making the "terminal" look more legitimate and recognizable.
+
+The next thing we implemented was backspace, so that instead of printing an unreadable ASCII backspace character, it would actually delete the previous character in the command.  We did this by testing if the character entered was either Backspace or Delete (ASCII codes 127 or 8).  If it is, we move the cursor back by one place and rewrite that slot with a space character, thus "erasing" the previous character in the display, and then moving back once again, ready to rewrite the space character.  Then, we change the values in our array to match the display by rewriting the last character entered into the array with a null character.
 
 ### USB-TTL Serial Cable
 :-1: :cry: :sob: :disappointed: :-1:
