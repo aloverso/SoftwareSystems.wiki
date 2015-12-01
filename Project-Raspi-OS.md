@@ -90,3 +90,10 @@ However, nothing showed up on the terminal when we booted our own kernel onto th
 However, when we scoped the pins while our own kernel was printing, there were no spikes.  What this told us is that the problem is in our software, and it's not actually transmitting across the pins.  Our other guess was that it was transmitting some kind of raw format that was unreadable through the USB or through PuTTY, but it seems like it's just not sending anything at all.
 
 Our process for solving this is looking into the lines of code that are actually controlling these pins, and trying to understand what they mean, what they are doing, and how they can be changed to achieve our goal.
+
+## Sprint 6 - The Home Stretch
+
+**Goals:**
+1. Further investigate USB-TTL connection.  Deadline for progress: Friday 12/4
+2. Implement interrupt handler
+3. Implement Scheme or LISP
