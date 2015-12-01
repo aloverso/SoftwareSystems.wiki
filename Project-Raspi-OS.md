@@ -94,6 +94,9 @@ Our process for solving this is looking into the lines of code that are actually
 ## Sprint 6 - The Home Stretch
 
 **Goals:**
+
 1. Further investigate USB-TTL connection.  Deadline for progress: Friday 12/4
+
 2. Implement interrupt handler
+
 3. Implement Scheme or LISP
