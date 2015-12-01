@@ -76,4 +76,4 @@ The `-L` option gives the directory of our cross-compiler's libgcc location, and
 
 
 ### USB-TTL Serial Cable
-# :-1: :cry: :sob: :disappointed: :-1:
+:-1: :cry: :sob: :disappointed: :-1:
