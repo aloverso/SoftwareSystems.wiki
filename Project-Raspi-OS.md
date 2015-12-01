@@ -71,3 +71,9 @@ myos.elf: *.o
 	$(CC) -T linker.ld -o $@ -ffreestanding -O2 -nostdlib *.o -L~/opt/cross/lib/gcc/arm-none-eabi/4.8.4 -lgcc
 ```
 The `-L` option gives the directory of our cross-compiler's libgcc location, and then we use the `-lgcc` command to specify which library we're looking for.  This also needs to be at the end of the line, we learned - it can't be stuck in the middle of the command.
+
+### Shell Improvements
+
+
+### USB-TTL Serial Cable
+:-1: :cry: :sob: :disappointed: :-1:
