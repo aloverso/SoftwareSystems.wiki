@@ -77,3 +77,11 @@ The `-L` option gives the directory of our cross-compiler's libgcc location, and
 
 ### USB-TTL Serial Cable
 :-1: :cry: :sob: :disappointed: :-1:
+
+The USB-TTL cable connects to the Power, Ground, TX, and RX pins on the Pi and to a USB port on our laptop.  When we load the default Raspbian image into the SD card, the cable works and we can connect to the Pi terminal via PuTTY through the serial COM port.  From this, we know that the cable works and we're connecting it to the right pins.
+
+However, nothing showed up on the terminal when we booted our own kernel onto the Pi.  So, with Raspbian running a script on the Pi, we scoped the TX/RX pins to see what the packets it was sending looked like.  Our script printed "hello, world" to the screen once per second, and we saw a small spike in the voltage from the TX pin every second.
+
+However, when we scoped the pins while our own kernel was printing, there were no spikes.  What this told us is that the problem is in our software, and it's not actually transmitting across the pins.  Our other guess was that it was transmitting some kind of raw format that was unreadable through the USB or through PuTTY, but it seems like it's just not sending anything at all.
+
+Our process for solving this is looking into the lines of code that are actually controlling these pins, and trying to understand what they mean, what they are doing, and how they can be changed to achieve our goal.
