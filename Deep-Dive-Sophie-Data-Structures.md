@@ -54,19 +54,22 @@ An object in OOP is essentially a record with methods specialized to handle that
 
 Record:
 A sample implementation:
-`struct Date {`
-   `int year;`
-   `int month;`
-   `int day;`
-`};`
+```
+struct Date {
+   int year;
+   int month;
+   int day;
+};
+```
 
 Then to use the struct:
 
-`Date birthday;`
-`birthday.year = 1995;`
-`birthday.month = 4;`
-`birthday.day = 3;`
-
+```
+Date birthday;
+birthday.year = 1995;
+birthday.month = 4;
+birthday.day = 3;
+```
 
 Structs can be nested.
 
