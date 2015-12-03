@@ -1,8 +1,9 @@
 We can categorize data structures into three groups:
-Primitives (Bool, Char)
-Composite Types
-Abstract Types
+* [Basic Type](#basic)
+* [Composite Types](#composite)
+* [Abstract Types](#abstract)
 
+##Basic
 Basic Type is a basic building block provided by the programming language. (Think alphanumerics)
 Built-in type is a data type that the programming language provides built-in support. (Python’s tuples, Lisp’s rational numbers)
 
@@ -17,7 +18,7 @@ In C, char is the smallest addressable unit of memory (8 bits)
 Strings are a series of characters. Can be implemented as an array of chars with delimiter at the end for termination (usually NUL). Languages have their own string implementation methods.
 
 
-Composite Types
+##Composite
 
 The name “composite” comes from the fact that the data type is constructed by the primitive data types of the languages. 
 
@@ -85,7 +86,7 @@ printf(t.ival)
 >>64
 
 
-Abstract Data Type
+##Abstract
 
 An abstract data type is defined by its behavior from the POV of the user of the data. It’s a mathematical model, in contrast to a data structure which is a representation of data in the POV of an implementer.
 i.e 
