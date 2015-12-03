@@ -3,12 +3,20 @@ We can categorize data structures into three groups:
 * [Composite Types](#composite)
 * [Abstract Types](#abstract)
 
-##Basic
-Basic Type is a basic building block provided by the programming language. (Think alphanumerics)
+##Primitives
+Primitives types are basic building blocks provided by the programming language. (Think alphanumerics)
 Built-in type is a data type that the programming language provides built-in support. (Python’s tuples, Lisp’s rational numbers)
 
-
 An int primitive varies in the amount of information it can store based on its length.
+
+| Bits |            Name |         Range | C/C++ Implementation |
+|-----|----------------|--------------|----------------------|
+| 8    | byte, octet     | -2<sup>7</sup> to 2<sup>7</sup>-1  | int8_t, char         |
+|      |                 | 2<sup>8 - 1 | uint8_t, char        |
+| 16   | word, short     |-2<sup>15</sup> to 2<sup>15</sup>-1 | int16_t, short, int  |
+|      |                 | 2<sup>16 - 1| uint16_t             |
+| 32   | word, long, int | -2<sup>31</sup> to 2<sup>31</sup>-1| int32_t, int, long   |
+|      |                 | 2<sup>32 - 1| uint32_t             |
 
 Other types include:
 Booleans
