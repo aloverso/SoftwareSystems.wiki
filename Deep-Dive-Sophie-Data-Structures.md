@@ -19,9 +19,10 @@ An int primitive varies in the amount of information it can store based on its l
 |      |                 | 2<sup>32 - 1| uint32_t             |
 
 Other types include:
-Booleans
+Booleans:
 Only encode true/false. In C++, bool can be implicitly converted to int (i.e true+true=2)
-Char
+
+Char:
 In C, char is the smallest addressable unit of memory (8 bits)
 Strings are a series of characters. Can be implemented as an array of chars with delimiter at the end for termination (usually NUL). Languages have their own string implementation methods.
 
@@ -36,7 +37,7 @@ Can be implemented by an array data structure, but also by other means like hash
 
 Array:
 An array data structure is modeled like so:
-get(A, I): gets data stored in array A at tupel integer index I
+get(A, I): gets data stored in array A at tuple integer index I
 set(A, I, V): sets value V in array A at index I
 The get and set operations are required to satisfy
 get(set(A, I, V), I) = V: elements behave like variables
@@ -53,18 +54,18 @@ An object in OOP is essentially a record with methods specialized to handle that
 
 Record:
 A sample implementation:
-struct Date {
-   int year;
-   int month;
-   int day;
-};
+`struct Date {`
+   `int year;`
+   `int month;`
+   `int day;`
+`};`
 
 Then to use the struct:
 
-Date birthday;
-birthday.year = 1995;
-birthday.month = 4;
-birthday.day = 3;
+`Date birthday;`
+`birthday.year = 1995;`
+`birthday.month = 4;`
+`birthday.day = 3;`
 
 
 Structs can be nested.
@@ -75,23 +76,22 @@ Thus, the size of a union is the size of its largest data member.
 
 
 Union:
-struct Test
-{  
-    enum {char, int, float} flags;
-    union {
-        int ival;
-        float fval;
-        char *sval;
-    } ;
-} Test;
+`struct Test`
+`{  `
+    `enum {char, int, float} flags;`
+    `union {`
+        `int ival;`
+        `float fval;`
+        `char *sval;`
+    `} ;`
+`} Test;`
 
 In a union, all the data members are mapped to the same address. Hence it only stores one thing at a time.
 To use:
 
-Test t = {int, 64}
-printf(t.ival)
-
->>64
+`Test t = {int, 64}`
+`printf(t.ival)`
+`>>64`
 
 
 ##Abstract
@@ -121,6 +121,7 @@ Hence, this data type is LIFO. If an element is pushed when the stack is full, w
 Stack:
 In high level languages, stacks are implemented through linked lists or arrays.
 
+```
 structure stack:
     maxsize : integer
     top : integer
@@ -130,8 +131,9 @@ procedure initialize(stk : stack, size : integer):
     stk.items ← new array of size items, initially empty
     stk.maxsize ← size
     stk.top ← 0
+```
 
-
+```
 structure frame:
     data : item
     next : frame or nil
@@ -143,12 +145,11 @@ structure stack:
 procedure initialize(stk : stack):
     stk.head ← nil
     stk.size ← 0
-
-
+```
 
 
 Queue:
-Additions are added to the end of the collection, and data is extracted from the top of the collection. Hence, FIFO.
+Additions are added to the end of the collection, and data is extracted from the top of the collection.
 Theoretically, a queue does not have a specific capacity. Elements can always be added or removed from the queue. 
 Queues are typically implemented as linked/doubly linked lists. Operations are completed in O(1) time.
 
@@ -164,8 +165,9 @@ Tree:
 A tree has a root value and substructures of nodes with children. It is a group of nodes, where each node has a value and a list of references to other nodes. No two references may point to the same node.  (i.e no child node has two parent nodes)
 
 Heap:
-Specialized tree based structure with a heap property:
-If A is a parent node of B then the key of node A is ordered with respect to the key of node B.The same ordering applies across the heap.
+Is a specialized tree based structure with a heap property, where:
+If A is a parent node of B then the key of node A is ordered with respect to the key of node B. The same ordering applies across the heap.
+
 It is typically implemented as an implicit data structure using an array.
 
 Heap:
