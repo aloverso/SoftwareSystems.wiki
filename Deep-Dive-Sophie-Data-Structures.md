@@ -76,23 +76,16 @@ Thus, the size of a union is the size of its largest data member.
 
 
 Union:
-`struct Test`
-`{  `
-    `enum {char, int, float} flags;`
-    `union {`
-        `int ival;`
-        `float fval;`
-        `char *sval;`
-    `} ;`
-`} Test;`
 
 In a union, all the data members are mapped to the same address. Hence it only stores one thing at a time.
 To use:
 
-`Test t = {int, 64}`
-`printf(t.ival)`
-`>>64`
+```
+Test t = {int, 64}
+printf(t.ival)
 
+>>64
+```
 
 ##Abstract
 
