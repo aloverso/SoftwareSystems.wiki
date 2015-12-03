@@ -14,4 +14,4 @@
 
 [Raagini - ARM Assembly]()
 
-[Sophie - Data Structures]()
+[Sophie - Data Structures](https://github.com/aloverso/SoftwareSystems/wiki/Deep-Dive-Sophie-Data-Structures)
