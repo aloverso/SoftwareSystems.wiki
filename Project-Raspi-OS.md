@@ -95,13 +95,14 @@ Our process for solving this is looking into the lines of code that are actually
 
 **Goals:**
 
-1. Further investigate USB-TTL connection.  Deadline for progress: Friday 12/4
+After much trial-and-error, we figured out the problems we were having with our USB-TTL connection.
 
-UART vs. miniUART 
-We were using the UART, which is internal, rather than the miniUART, which is external.
+##### Base Address
+As it turns out, different RaspberryPi models have different peripheral base addresses. We had been using a base address of `0x20000000` when the correct base address for our RaspberryPi model (RasPi 2B) was `0x3F000000`.  (This change in base address in our model was due to a change in ARM processor -- ARMv6 to ARMv7.) Because of this, all of our register addresses were wrong. We were able to fix this by substituting in the correct base address.
 
-Base Address
-We were using the base address for the wrong RaspberryPi model.
+##### UART vs. miniUART 
+The RaspberryPi has two UARTs: one that internal, and one that is external (the miniUART).  Because we had been using the internal UART, we were able to successfully emulate our kernel on QEMU, but were not able to run it on the RaspberryPi and communicate with it via PuTTY.  Switching over to the miniUART allowed us to solve this problem.
+
 
 2. Implement interrupt handler
 
