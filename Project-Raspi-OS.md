@@ -93,8 +93,6 @@ Our process for solving this is looking into the lines of code that are actually
 
 ## Sprint 6 - The Home Stretch
 
-**Goals:**
-
 After much trial-and-error, we figured out the problems we were having with our USB-TTL connection.
 
 ##### Base Address
@@ -103,7 +101,8 @@ As it turns out, different RaspberryPi models have different peripheral base add
 ##### UART vs. miniUART 
 The RaspberryPi has two UARTs: one that internal, and one that is external (the miniUART).  Because we had been using the internal UART, we were able to successfully emulate our kernel on QEMU, but were not able to run it on the RaspberryPi and communicate with it via PuTTY.  Switching over to the miniUART allowed us to solve this problem.
 
+**Goals:**
 
-2. Implement interrupt handler
+1. Implement interrupt handler
 
-3. Implement Scheme or LISP
+2. Implement Scheme or LISP
