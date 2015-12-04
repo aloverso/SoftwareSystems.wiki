@@ -93,7 +93,7 @@ Our process for solving this is looking into the lines of code that are actually
 
 ## Sprint 6 - The Home Stretch
 
-After much trial-and-error, we figured out the problems we were having with our USB-TTL connection.
+After much trial-and-error, we figured out the problems we were having with our USB-TTL connection:
 
 ##### Base Address
 As it turns out, different RaspberryPi models have different peripheral base addresses. We had been using a base address of `0x20000000` when the correct base address for our RaspberryPi model (RasPi 2B) was `0x3F000000`.  (This change in base address in our model was due to a change in ARM processor -- ARMv6 to ARMv7.) Because of this, all of our register addresses were wrong. We were able to fix this by substituting in the correct base address.
