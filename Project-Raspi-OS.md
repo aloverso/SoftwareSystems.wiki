@@ -98,8 +98,8 @@ After much trial-and-error, we figured out the problems we were having with our 
 ##### Base Address
 As it turns out, different RaspberryPi models have different peripheral base addresses. We had been using a base address of `0x20000000` when the correct base address for our RaspberryPi model (RasPi 2B) was `0x3F000000`.  (This change in base address in our model was due to a change in ARM processor -- ARMv6 to ARMv7.) Because of this, all of our register addresses were inherently wrong. We were able to fix this by substituting in the correct base address.
 
-##### UART vs. miniUART 
-The RaspberryPi has two UARTs: one that internal, and one that is external (the mini-UART).  Because we had been using the internal UART, we were able to successfully emulate our kernel using QEMU, but were not able to run it on the RaspberryPi and communicate with it via PuTTY.  In order to switch over to the mini-UART, we had to update the addresses of all the registers we were accessing (on top of the base address change).  We were able to do this by referencing the [data sheet](http://www.farnell.com/datasheets/1521578.pdf) for our particular ARM peripherals.
+##### UART vs. mini-UART 
+The RaspberryPi has two UARTs: one that internal, and one that is external (the mini-UART).  Because we had been using the internal UART, we were able to successfully emulate our kernel using QEMU, but were not able to run it on the RaspberryPi and communicate with it via PuTTY.  In order to switch over to the mini-UART, we had to update the addresses the registers we were accessing (on top of the base address change).  We were able to do this by referencing the [data sheet](http://www.farnell.com/datasheets/1521578.pdf) for our particular ARM peripherals.
 
 **Goals:**
 
