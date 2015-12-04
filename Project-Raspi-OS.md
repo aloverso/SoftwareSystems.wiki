@@ -97,6 +97,12 @@ Our process for solving this is looking into the lines of code that are actually
 
 1. Further investigate USB-TTL connection.  Deadline for progress: Friday 12/4
 
+UART vs. miniUART 
+We were using the UART, which is internal, rather than the miniUART, which is external.
+
+Base Address
+We were using the base address for the wrong RaspberryPi model.
+
 2. Implement interrupt handler
 
 3. Implement Scheme or LISP
