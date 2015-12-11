@@ -149,4 +149,4 @@ int convert_to_int (unsigned char instr[]){
 ```
 Both functions were interesting to write, since there was quite a bit of brain twisting involved to find the correct logic for what we needed to do.
 
-Our fully commented calculator code can be viewed (here)[https://github.com/aloverso/SoftwareSystems/blob/master/os/include/calc.c] for more detailed information.
+Our fully commented calculator code can be viewed [here](https://github.com/aloverso/SoftwareSystems/blob/master/os/include/calc.c) for more detailed information.
