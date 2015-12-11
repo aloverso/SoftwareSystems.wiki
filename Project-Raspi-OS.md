@@ -106,3 +106,33 @@ The RaspberryPi has two UARTs: one that is internal, and one that is external (t
 1. Implement interrupt handler
 
 2. Implement Scheme or LISP
+
+#####Sample Program
+In order to demonstrate the effectiveness of our OS, we wrote a sample calculator program that runs when the user types "calc", then presses enter in the command line. The OS then "launches" the calculator application, which runs inside of a while loop that checks that the user hasn't typed "quit".
+
+The main challenge of the calculator program was converting character arrays into integers to do math, then converting the results of the arithmetic back into a string for displaying over uart puts. Also, as our OS doesn't currently have memory management, we don't have access to functions like malloc or free. In order to pass the results around various functions, we passes things around by reference.
+
+```
+void convert_to_str(int int_in, unsigned char res[]){
+	int j = 0;
+	int cur_num = 0;
+	int k = 0;
+	char temp;
+	while (int_in > 0){
+		cur_num = int_in % 10;
+		int_in = int_in/10;
+		res[j] = cur_num + '0';
+		j++;
+	}
+	res[j+1] = '\0';
+	j--;
+	while (j > k){
+		temp = res[k];
+		res[k] = res[j];
+		res[j] = temp;
+		k++;
+		j--;
+	}
+
+}
+```
