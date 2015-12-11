@@ -93,6 +93,8 @@ Our process for solving this is looking into the lines of code that are actually
 
 ## Sprint 6 - The Home Stretch
 
+### UART Things
+
 After much trial-and-error, we figured out the problems we were having with our USB-TTL connection:
 
 ##### Base Address
@@ -101,18 +103,12 @@ As it turns out, different RaspberryPi models have different peripheral base add
 ##### UART vs. mini-UART 
 The RaspberryPi has two UARTs: one that is internal, and one that is external (the mini-UART).  Only the mini-UART can be accessed by the GPIO pins. Because we had been using the internal UART, we were able to successfully emulate our kernel using QEMU, but were not able to run it on the RaspberryPi and communicate with it via PuTTY.  In order to switch over to the mini-UART, we had to update the addresses of the registers we were accessing (on top of the base address change).  We were able to do this by referencing the [data sheet](http://www.farnell.com/datasheets/1521578.pdf) for our particular ARM peripherals.
 
-**Goals:**
+### Sample Calculator Program
+In order to demonstrate the effectiveness of our OS, we wrote a sample calculator program that runs when the user types `calc`, then presses enter in the command line. The OS then "launches" the calculator application, which runs inside of a while loop that checks that the user hasn't typed `quit`.
 
-1. Implement interrupt handler
+The main challenge of the calculator program was converting character arrays into integers to do math, then converting the results of the arithmetic back into a string for displaying over uart puts. Also, as our OS doesn't currently have memory management, we don't have access to functions like `malloc` or `free`. In order to pass the results around various functions, we pass things around by reference.
 
-2. Implement Scheme or LISP
-
-#####Sample Program
-In order to demonstrate the effectiveness of our OS, we wrote a sample calculator program that runs when the user types "calc", then presses enter in the command line. The OS then "launches" the calculator application, which runs inside of a while loop that checks that the user hasn't typed "quit".
-
-The main challenge of the calculator program was converting character arrays into integers to do math, then converting the results of the arithmetic back into a string for displaying over uart puts. Also, as our OS doesn't currently have memory management, we don't have access to functions like malloc or free. In order to pass the results around various functions, we passes things around by reference.
-
-Below is what the convert to string function looks like--instead of returning a char array, we pass the res[] array into the function to modify by reference.
+Below is what the convert to string function looks like--instead of returning a `char` array, we pass the `res[]` array into the function to modify by reference:
 ```
 void convert_to_str(int int_in, unsigned char res[]){
 	int j = 0;
@@ -137,7 +133,7 @@ void convert_to_str(int int_in, unsigned char res[]){
 }
 ```
 
-The convert to int function is a bit easier, since we can directly return an integer from these functions.
+The convert to `int` function is a bit easier, since we can directly return an integer from these functions.
 
 ```
 int convert_to_int (unsigned char instr[]){
