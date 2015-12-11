@@ -133,8 +133,7 @@ void convert_to_str(int int_in, unsigned char res[]){
 }
 ```
 
-The convert to `int` function is a bit easier, since we can directly return an integer from these functions.
-
+The convert to `int` function is a bit easier, since we can directly return an integer from these functions:
 ```
 int convert_to_int (unsigned char instr[]){
 	int i = 0;
