@@ -112,6 +112,7 @@ In order to demonstrate the effectiveness of our OS, we wrote a sample calculato
 
 The main challenge of the calculator program was converting character arrays into integers to do math, then converting the results of the arithmetic back into a string for displaying over uart puts. Also, as our OS doesn't currently have memory management, we don't have access to functions like malloc or free. In order to pass the results around various functions, we passes things around by reference.
 
+Below is what the convert to string function looks like--instead of returning a char array, we pass the res[] array into the function to modify by reference.
 ```
 void convert_to_str(int int_in, unsigned char res[]){
 	int j = 0;
@@ -133,6 +134,21 @@ void convert_to_str(int int_in, unsigned char res[]){
 		k++;
 		j--;
 	}
-
 }
 ```
+
+The convert to int function is a bit easier, since we can directly return an integer from these functions.
+
+```
+int convert_to_int (unsigned char instr[]){
+	int i = 0;
+	int res = 0;
+	while (instr[i] != '\0'){
+		res = res*10;
+		res += instr[i] - 48;
+		i++;
+	}
+	return res;
+}
+```
+Both functions were interesting to write, since there was quite a bit of brain twisting involved to find the correct logic for what we needed to do.
