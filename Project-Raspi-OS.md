@@ -106,7 +106,7 @@ The RaspberryPi has two UARTs: one that is internal, and one that is external (t
 ### Sample Calculator Program
 In order to demonstrate the effectiveness of our OS, we wrote a sample calculator program that runs when the user types `calc`, then presses enter in the command line. The OS then "launches" the calculator application, which runs inside of a while loop that checks that the user hasn't typed `quit`.
 
-The main challenge of the calculator program was converting character arrays into integers to do math, then converting the results of the arithmetic back into a string for displaying over UART `puts`. Also, as our OS doesn't currently have memory management, we don't have access to functions like `malloc` or `free`. In order to pass the results around various functions, we pass things around by reference.
+The main challenge of the calculator program was converting character arrays into integers to do math, then converting the results of the arithmetic back into a string for displaying over `uart_puts`. Also, as our OS doesn't currently have memory management, we don't have access to functions like `malloc` or `free`. In order to pass the results around various functions, we pass things around by reference.
 
 Below is what the convert to string function looks like--instead of returning a `char` array, we pass the `res[]` array into the function to modify by reference:
 ```
