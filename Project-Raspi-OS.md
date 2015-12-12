@@ -132,6 +132,7 @@ void convert_to_str(int int_in, unsigned char res[]){
 	}
 }
 ```
+Convert to string works by taking the number in the ones place in the input integer, converting the number to a string, then appending to the res char array. In the next step, we divide the input integer by 10 to get the next number in the char array. Since we add elements to the char array by going from the smallest place to the largest, we have to invert the char array at the end, which is done by using conventional inverse string logic.
 
 The convert to `int` function is a bit easier, since we can directly return an integer from these functions:
 ```
