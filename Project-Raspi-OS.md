@@ -132,9 +132,9 @@ void convert_to_str(int int_in, unsigned char res[]){
 	}
 }
 ```
-Convert to string works by taking the number in the ones place in the input integer, converting the number to a string, then appending to the res char array. In the next step, we divide the input integer by 10 to get the next number in the char array. Since we add elements to the char array by going from the smallest place to the largest, we have to invert the char array at the end, which is done by using conventional inverse string logic.
+`convert_to_string` works by taking the number in the ones place in the input integer, converting the number to a string, then appending to the `res` char array. In the next step, we divide the input integer by 10 to get the next number in the char array. Since we add elements to the char array by going from the smallest place to the largest, we have to invert the char array at the end, which is done by using conventional inverse string logic.
 
-The convert to `int` function is a bit easier, since we can directly return an integer from these functions:
+The `convert_to _int` function is a bit easier, since we can directly return an integer from these functions:
 ```
 int convert_to_int (unsigned char instr[]){
 	int i = 0;
@@ -147,7 +147,7 @@ int convert_to_int (unsigned char instr[]){
 	return res;
 }
 ```
-Convert to int takes the first character of the `instr[]` input `char` array, converts it to an `int` by subtracting `0` (ASCII code `48`), then stores the value in `res`.  For each subsequent character, `res` is multiplied by `10` (to move the previous value one decimal place to the left), and the new value is added to `res`.  This continues for the length of the input array, and the function returns the resulting `int` value.
+`convert_to_int` takes the first character of the `instr[]` input `char` array, converts it to an `int` by subtracting `0` (ASCII code `48`), then stores the value in `res`.  For each subsequent character, `res` is multiplied by `10` (to move the previous value one decimal place to the left), and the new value is added to `res`.  This continues for the length of the input array, and the function returns the resulting `int` value.
 
 Both functions were interesting to write, since there was quite a bit of brain twisting involved to find the correct logic for what we needed to do.
 
