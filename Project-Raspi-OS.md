@@ -146,7 +146,8 @@ int convert_to_int (unsigned char instr[]){
 	}
 	return res;
 }
-```
+Convert to int takes the first character of the `instr[]` input `char` array, converts it to an `int` by subtracting `0` (ASCII code `48`), then stores the value in `res`.  For each subsequent character, `res` is multiplied by `10` (to move the previous value one decimal place to the left), and the new value is added to `res`.  This continues for the length of the input array, and the function returns the resulting `int` value.
+
 Both functions were interesting to write, since there was quite a bit of brain twisting involved to find the correct logic for what we needed to do.
 
-Our fully commented calculator code can be viewed [here](https://github.com/aloverso/SoftwareSystems/blob/master/os/include/calc.c) for more detailed information.
+Our full calculator code can be viewed [here](https://github.com/aloverso/SoftwareSystems/blob/master/os/include/calc.c) for more detailed information.
