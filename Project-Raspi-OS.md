@@ -152,3 +152,5 @@ The `convert_to_int` function takes the first character of the input char array 
 Both functions were interesting to write, since there was quite a bit of brain twisting involved to find the correct logic for what we needed to do.
 
 Our full calculator code can be viewed [here](https://github.com/aloverso/SoftwareSystems/blob/master/os/include/calc.c) for more detailed information.
+
+### Interrupt Handling
