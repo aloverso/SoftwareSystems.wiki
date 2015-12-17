@@ -191,10 +191,10 @@ start.elf
 start_cd.elf
 ```
 
-7. Next, you need to create a new `kernel.img` file to put onto the SD card as a replacement.  This can be easily done from the `myos.elf` file already created.  Use the cross-compiler to make the new file:
+Next, you need to create a new `kernel.img` file to put onto the SD card as a replacement.  This can be easily done from the `myos.elf` file already created.  Use the cross-compiler to make the new file:
 ```
 arm-none-eabi-objcopy myos.elf -O binary kernel.img
 ```
 You can then copy and replace the `kernel.img` file on the SD card.
 
-8. Insert the SD card into the Pi, and connect the USB-TTL cable to the correct pins and to your computer.  Use device manager to see the COM port number of the cable, and then open a program like PuTTY.  Choose the "Serial" option, and type the right COM port number.  Make sure that the baud rate is set to 115200.  Then, hit enter and you should be ready to go!
+Insert the SD card into the Pi, and connect the USB-TTL cable to the correct pins and to your computer.  Use device manager to see the COM port number of the cable, and then open a program like PuTTY.  Choose the "Serial" option, and type the right COM port number.  Make sure that the baud rate is set to 115200.  Then, hit enter and you should be ready to go!
