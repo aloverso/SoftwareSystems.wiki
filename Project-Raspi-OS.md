@@ -157,4 +157,10 @@ Our full calculator code can be viewed [here](https://github.com/aloverso/Softwa
 
 At this point, we have a fully functional calculator, and an LED that can blink at different frequencies. The final step was to make it seem like they were happening at the same time. Processors can't actually multitask, but we can simulate multitasking through timing, scheduling, and interrupts. 
 
-We chose to implement an interrupt routine around the UART transmission, because in general a processor uses an interrupt-driven UART handler
+We chose to implement an interrupt routine around the UART transmission, because in general a processor uses an interrupt-driven UART handler. This involved setting up an interrupt in the assembly bootloader code. When an interrupt is triggered on a configured register, the assembly creates a stack to save our current position and data, and jumps to the interrupt handler. Once the interrupt is handled, the stack is unwound and we resume from where we stopped.
+
+The while loop runs the LED-blinking at a certain frequency. Once the user types something, the processor sees that data is available on the UART register, and interrupts the main loop. In the interrupt handler, the data (characters) are put into a buffer and read. If there's something to interpret, we process the data. 
+
+In the general mode, the shell echoes what the user typed or accepts a number as a frequency to blink the LED. For example, if the user types 2, the LED blinks 2 times per second. In calculator mode, parsing the input means putting the characters into a calculation string, and pressing enter outputs the calculation. 
+
+Because we have implemented an interrupt routine, the Raspberry Pi seems to run these calculations while also blinking the LED.
