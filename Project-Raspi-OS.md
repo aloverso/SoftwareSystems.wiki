@@ -169,6 +169,32 @@ Because we have implemented an interrupt routine, the Raspberry Pi seems to run 
 
 1. Follow [this tutorial](http://wiki.osdev.org/GCC_Cross-Compiler) to create a GCC Cross-Compiler with `arm-none-eabi` as the target
 
-2. Clone our repository.  Right now, it works on a Raspberry Pi 2 Model B, in terms of the register addresses.  You can probably make it work on a Pi 1 by changing all base address that start with `0x3F` to start with `0x20` instead - the base address for a Pi 1.  Leave the rest of the address the same.  Additionally, if you want to run it in an emulator like QEMU, it needs different base addresses and cannot access the mini-UART.  Follow [these instructions](http://wiki.osdev.org/Raspberry_Pi_Bare_Bones#Testing_your_operating_system_.28QEMU.29) to install a fork of QEMU that supports Raspberry Pi.  Then, in our code, in [`os/include/gpio.h`](https://github.com/aloverso/SoftwareSystems/blob/master/os/include/gpio.h) there is a variable called BAREMETAL.  Toggling this to 0 will let it be run on QEMU, a value of 1 will let it be run on baremetal Pi.
+2. Clone our repository.  Right now, it works on a Raspberry Pi 2 Model B, in terms of the register addresses.  You can probably make it work on a Pi 1 by changing all base address that start with `0x3F` to start with `0x20` instead - the base address for a Pi 1.  Leave the rest of the address the same.  Additionally, if you want to run it in an emulator like QEMU, it needs different base addresses and cannot access the mini-UART.  Follow [these instructions](http://wiki.osdev.org/Raspberry_Pi_Bare_Bones#Testing_your_operating_system_.28QEMU.29) to install a fork of QEMU that supports Raspberry Pi.  Then, in our code, in [`os/include/gpio.h`](https://github.com/aloverso/SoftwareSystems/blob/master/os/include/gpio.h) there is a variable called `BAREMETAL`.  Toggling this to 0 will let it be run on QEMU, a value of 1 will let it be run on baremetal Pi.
 
-3. 
+3. Run [`os/comp.sh`](https://github.com/aloverso/SoftwareSystems/blob/master/os/comp.sh), a simple script that invokes our makefile and creates a binary file of the kernel.
+
+4. If you want to run QEMU, you can use the `myos.elf` file that gets created by the Makefile.  Simply run the [`os/run_qemu.sh`](https://github.com/aloverso/SoftwareSystems/blob/master/os/run_qemu.sh) to start QEMU and interact with the OS in terminal.
+
+5. If you want to run it on baremetal Pi, there are some additional steps to follow.  First, obtain a USB-TTL Serial cable like [this one](https://www.adafruit.com/products/954) and connect it to the Pi 2 [with these pins](http://wiki.osdev.org/images/3/36/ARM_RaspberryPi_serial.jpg).
+
+6. Then, get a micro-SD card (and adapter for your computer, if necessary).  Boot [Raspbian](https://www.raspberrypi.org/downloads/raspbian/) onto it.  For this project, we used Raspbian Jessie.  Use a program like WinDiskImager to write the download file to the SD card.  Then, delete `kernel7.img` from the SD card.  We deleted some additional unnecessary files as well, such that our SD card contained only the following that are necessary:
+```
+overlays (folder)
+bootcode.bin
+cmdline.txt
+config.txt
+fixup.dat
+fixup_cd.dat
+issue.txt
+kernel.img
+start.elf
+start_cd.elf
+```
+
+7. Next, you need to create a new `kernel.img` file to put onto the SD card as a replacement.  This can be easily done from the `myos.elf` file already created.  Use the cross-compiler to make the new file:
+```
+arm-none-eabi-objcopy myos.elf -O binary kernel.img
+```
+You can then copy and replace the `kernel.img` file on the SD card.
+
+8. Insert the SD card into the Pi, and connect the USB-TTL cable to the correct pins and to your computer.  Use device manager to see the COM port number of the cable, and then open a program like PuTTY.  Choose the "Serial" option, and type the right COM port number.  Make sure that the baud rate is set to 115200.  Then, hit enter and you should be ready to go!
