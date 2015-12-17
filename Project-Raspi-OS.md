@@ -164,3 +164,11 @@ The while loop runs the LED-blinking at a certain frequency. Once the user types
 In the general mode, the shell echoes what the user typed or accepts a number as a frequency to blink the LED. For example, if the user types 2, the LED blinks 2 times per second. In calculator mode, parsing the input means putting the characters into a calculation string, and pressing enter outputs the calculation. 
 
 Because we have implemented an interrupt routine, the Raspberry Pi seems to run these calculations while also blinking the LED.
+
+## How To Run Our OS from Scratch
+
+1. Follow [this tutorial](http://wiki.osdev.org/GCC_Cross-Compiler) to create a GCC Cross-Compiler with `arm-none-eabi` as the target
+
+2. Clone our repository.  Right now, it works on a Raspberry Pi 2 Model B, in terms of the register addresses.  You can probably make it work on a Pi 1 by changing all base address that start with `0x3F` to start with `0x20` instead - the base address for a Pi 1.  Leave the rest of the address the same.  Additionally, if you want to run it in an emulator like QEMU, it needs different base addresses and cannot access the mini-UART.  Follow [these instructions](http://wiki.osdev.org/Raspberry_Pi_Bare_Bones#Testing_your_operating_system_.28QEMU.29) to install a fork of QEMU that supports Raspberry Pi.  Then, in our code, in [`os/include/gpio.h`](https://github.com/aloverso/SoftwareSystems/blob/master/os/include/gpio.h) there is a variable called BAREMETAL.  Toggling this to 0 will let it be run on QEMU, a value of 1 will let it be run on baremetal Pi.
+
+3. 
