@@ -155,3 +155,6 @@ Our full calculator code can be viewed [here](https://github.com/aloverso/Softwa
 
 ### Interrupt Handling
 
+At this point, we have a fully functional calculator, and an LED that can blink at different frequencies. The final step was to make it seem like they were happening at the same time. Processors can't actually multitask, but we can simulate multitasking through timing, scheduling, and interrupts. 
+
+We chose to implement an interrupt routine around the UART transmission, because in general a processor uses an interrupt-driven UART handler
