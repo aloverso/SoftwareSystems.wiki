@@ -1,3 +1,8 @@
+## FINAL
+[View our presentation](https://docs.google.com/presentation/d/1KcVODY3Bz0wwpP2_ySXiIo7kfaCRkcswHA8EwpAhRBQ/edit?usp=sharing)
+
+[Watch our demo video](https://www.youtube.com/watch?v=jyQzcuLt2gA)
+
 ## Sprint 4 - Get a Basic Kernel Running
 
 **Tasks Completed:**
